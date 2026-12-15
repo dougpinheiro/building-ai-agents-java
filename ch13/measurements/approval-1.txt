@@ -1,0 +1,16 @@
+plan 0, step 1. CHECK_STATUS ok: order 4822 is HELD_AT_HUB
+WAITING (address changes are checked for fraud): Change the address of order 4822 from 'Rua das Flores 12, Porto' to 'Avenida da Liberdade 100, Lisboa'
+To Ana: We are working on your request. One step needs a check by our team first: Change the address of order 4822 from 'Rua das Flores 12, Porto' to 'Avenida da Liberdade 100, Lisboa'. We will write again when it is done.
+
+plan 0, step 1. CHECK_STATUS ok: order 4822 is HELD_AT_HUB
+plan 0, step 2. CHANGE_ADDRESS ok: order 4822 goes to Avenida da Liberdade 100, 1250-145 Lisboa
+plan 0, step 3. REFUND_SHIPPING ok: refund R-501 of 7.90 EUR for order 4822
+plan 0, step 4. OPEN_TICKET ok: opened ticket T-1001
+DONE: Ticket T-1001. Order 4822 was held at hub, then shipped to Avenida da Liberdade 100, 1250-145 Lisboa. Refund R-501 of 7.90 EUR was processed for order 4822.
+
+plan 0, step 1. CHECK_STATUS ok: order 4907 is OUT_FOR_DELIVERY
+WAITING (refund over 10.00 EUR): Refund the shipping fee of order 4907: 14.90 EUR
+plan 0, step 1. CHECK_STATUS ok: order 4907 is OUT_FOR_DELIVERY
+plan 0, step 2. REFUND_SHIPPING FAILED: rejected by carla: 4907 is out for delivery today and not late.
+plan 1, step 1. OPEN_TICKET ok: opened ticket T-1002
+DONE: Ticket T-1002: Order 4907 is OUT_FOR_DELIVERY. Refund for shipping fee not applicable as order is not late.

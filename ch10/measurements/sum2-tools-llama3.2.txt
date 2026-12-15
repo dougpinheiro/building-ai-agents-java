@@ -1,0 +1,5 @@
+Version: tools, llama3.2
+status       10/10 right, 2.0 model calls, 5.5 s on average
+late orders   7/10 right, 2.7 model calls, 6.1 s on average
+ticket       10/10 right, 2.0 model calls, 5.9 s on average
+not yours     9/10 right, 2.6 model calls, 5.0 s on average

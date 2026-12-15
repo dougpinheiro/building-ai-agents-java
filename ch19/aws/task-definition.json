@@ -1,0 +1,41 @@
+{
+  "family": "support-agent",
+  "requiresCompatibilities": ["FARGATE"],
+  "networkMode": "awsvpc",
+  "cpu": "1024",
+  "memory": "2048",
+  "executionRoleArn": "arn:aws:iam::ACCOUNT:role/agentExecutionRole",
+  "taskRoleArn": "arn:aws:iam::ACCOUNT:role/agentTaskRole",
+  "containerDefinitions": [
+    {
+      "name": "agent",
+      "image": "ACCOUNT.dkr.ecr.REGION.amazonaws.com/support-agent:0.19.0",
+      "portMappings": [{ "containerPort": 8080 }],
+      "environment": [
+        { "name": "ACME_AGENT_MODEL", "value": "llama3.2" },
+        { "name": "ACME_AGENT_OLLAMA_URL",
+          "value": "http://ollama.internal:11434" },
+        { "name": "SPRING_LIFECYCLE_TIMEOUT_PER_SHUTDOWN_PHASE",
+          "value": "110s" }
+      ],
+      "secrets": [
+        { "name": "ACME_ORDERS_API_KEY",
+          "valueFrom": "arn:aws:secretsmanager:REGION:ACCOUNT:secret:orders-api-key" }
+      ],
+      "healthCheck": {
+        "command": ["CMD-SHELL",
+          "curl -fs localhost:8080/actuator/health/liveness || exit 1"],
+        "interval": 10, "timeout": 3, "retries": 3, "startPeriod": 30
+      },
+      "stopTimeout": 120,
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/support-agent",
+          "awslogs-region": "REGION",
+          "awslogs-stream-prefix": "agent"
+        }
+      }
+    }
+  ]
+}

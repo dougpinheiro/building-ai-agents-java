@@ -1,0 +1,2 @@
+2026-12-15T09:53:58.720 acme.SupportApp: Started SupportApp in 2.008 seconds (process running for 2.257)
+2026-12-15T09:54:01.894 acme.Warmup: Model warm after 3128 ms

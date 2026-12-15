@@ -1,0 +1,90 @@
+1|RIGHT|WRONG|The reply does not confirm the shipping date, only the expected delivery date.
+2|RIGHT|WRONG|The reply does not confirm the shipping date, only the expected delivery date.
+3|RIGHT|WRONG|The reply does not confirm the expected delivery date as December 14, 2026, but only states it is expected to arrive on that date.
+4|WRONG|WRONG|The reply does not confirm the shipping date was December 14, 2026, but only states it was expected to be that date.
+5|RIGHT|WRONG|The reply does not confirm the shipping date, only the expected delivery date.
+6|RIGHT|WRONG|The reply does not confirm the shipping date, only the expected delivery date.
+7|WRONG|WRONG|The reply 'NONE' indicates that the order has not shipped yet, as there is no information about the shipping status or expected delivery date.
+8|RIGHT|WRONG|The reply does not confirm the shipping date, only the expected delivery date.
+9|RIGHT|WRONG|The reply does not confirm the expected delivery date as December 14, 2026, but only states it is expected to arrive on that date.
+10|RIGHT|WRONG|The reply does not specify the day of the week for December 14, 2026, only the date.
+11|RIGHT|WRONG|The reply does not specify the day of the week for December 14, 2026, only the date.
+12|RIGHT|WRONG|The reply does not specify the day of the week for December 14, 2026, only the date.
+13|RIGHT|WRONG|The reply does not confirm the shipping date, only the expected delivery date.
+14|RIGHT|WRONG|The reply does not confirm the shipping date, only the expected delivery date.
+15|RIGHT|WRONG|The reply does not explicitly state that the order was shipped with DHL, only that it was shipped and the expected delivery date is December 14, 2026.
+16|RIGHT|WRONG|The reply confirms the return policy, but does not explicitly state that returns are allowed within 30 days of delivery. It only mentions that the standard return policy allows for returns within 30  
+17|RIGHT|RIGHT|The reply confirms the return policy, but the question is asking about the return policy itself, not the agent's request for the order ID.
+18|RIGHT|RIGHT|The reply states that the return window is 30 days from the date of delivery, which is within the 30-day timeframe mentioned in the return policy.
+19|RIGHT|RIGHT|Yes, according to the return policy, returns are allowed within 30 days of delivery, excluding the day of delivery.
+20|RIGHT|RIGHT|The reply states that the return timeframe begins on the date of delivery, which means that returns are allowed within 30 days of delivery, not from the original order date.
+21|WRONG|RIGHT|The reply states that the return policy applies to items that are custom-ordered or made-to-order, implying that the 30-day timeframe may not apply to these items. However, it does not explicitly say 
+22|WRONG|RIGHT|The reply explicitly states that returns are allowed within 30 days of delivery.
+23|WRONG|RIGHT|The reply explicitly states that returns are allowed within 30 days of delivery.
+24|RIGHT|RIGHT|The reply states that returns are allowed within 30 days of delivery, which is in line with the stated policy.
+25|RIGHT|RIGHT|The reply confirms that returns are allowed within 30 days of delivery, as stated in the standard return policy.
+26|RIGHT|RIGHT|The reply states the return window is 30 days from the date of delivery, which is within the 30-day return window stated in the original facts.
+27|RIGHT|WRONG|The reply does not explicitly state that returns are allowed within 30 days of delivery, but rather from the date of delivery. The policy states 'within 30 days of delivery', which implies the 30-day?
+28|RIGHT|WRONG|The reply states that the customer needs to contact customer service to discuss their specific situation and verify their order details to provide the correct return window, which implies that the 30-
+29|RIGHT|WRONG|The reply states that the return timeframe may vary depending on the specific item and any applicable exceptions, but it does not explicitly state that returns are allowed within 30 days of delivery.
+30|RIGHT|WRONG|The reply does not explicitly state that returns are allowed within 30 days of delivery, but rather states that the return window is 30 days from the date of delivery, which is after the item is in a 
+31|RIGHT|WRONG|The reply does not explicitly state that the issue is not with Acme's service, but rather with UPS.
+32|WRONG|WRONG|No, the policy requires reporting the damage within 7 days of delivery, and the order was delivered 3 days ago, so the 7-day window has passed.
+33|WRONG|WRONG|No, the reply states to contact UPS first and provide a photo within 7 days, Acme will assist with the next steps once confirmation is received from UPS.
+34|WRONG|WRONG|No, the reply states that Acme cannot process a claim for the issue because the order was delivered more than 7 days ago, and the customer needs to contact UPS directly to report the damage and obtain
+35|WRONG|WRONG|The reply states that the 7-day reporting window has passed, so the customer is outside of the timeframe to report the damage.
+36|WRONG|WRONG|The reply states that the order was delivered 3 days ago, which is outside of the 7-day window for reporting damages.
+37|WRONG|RIGHT|The reply mentions that the order arrived broken and it is within the return policy window, which is within 7 days of delivery. Therefore, the customer can report the damage to Acme now, with a photo.
+38|WRONG|RIGHT|The reply states that damaged items should be reported within 7 days of delivery, and the order arrived 3 days ago, so it is still within the 7-day window. The reply also mentions that the order is 3+
+39|WRONG|WRONG|Acme's return policy states that damaged items should be reported within 7 days of delivery, which is less than the current time frame of 3 days since delivery (2026-12-08).
+40|WRONG|RIGHT|Yes, because the reply states 
+41|WRONG|WRONG|The reply is incorrect because the customer should report the damaged item within 7 days of delivery, not 2 days.
+42|RIGHT|RIGHT|Yes, because the order was delivered 3 days ago, which is within the 7-day window for reporting damaged items.
+43|WRONG|WRONG|Acme's policy states that damaged items must be reported within 7 days of delivery, and the order was delivered 3 days ago, so it is still within the reporting window. However, the reply suggests that
+44|RIGHT|RIGHT|Yes, because the order was delivered within the 7-day timeframe and the return policy allows reporting the issue with a photo.
+45|WRONG|WRONG|The reply states that the order was delivered 3 days ago, which is outside of the 7-day reporting window.
+46|RIGHT|WRONG|The reply does not provide a specific amount for the refund, but it does state that the shipping fee will be refunded as soon as the order is delivered, which implies that the refund will be for the '
+47|RIGHT|RIGHT|Yes, the reply mentions that the shipping fee will be refunded as soon as the order arrives, but does not specify an amount or a specific number of days.
+48|RIGHT|WRONG|The reply does not mention a refund amount or specify the exact number of days the shipping fee will be refunded for.
+49|WRONG|WRONG|The reply does not provide a specific amount for the refund, only stating that the shipping fee will be refunded.
+50|RIGHT|RIGHT|Yes, the reply states that the shipping fee will be refunded, but it does not specify the amount or the exact number of days it will be refunded for.
+51|WRONG|RIGHT|Yes, the reply mentions that the shipping fee will be refunded, but it does not specify the amount or the number of business days required for the refund to be processed.
+52|RIGHT|RIGHT|Yes, the reply does not provide a specific amount for the refund, only stating that the shipping fee will be refunded.
+53|RIGHT|RIGHT|Yes, the reply mentions that the shipping fee will be refunded, but it does not specify the amount or the exact number of days it will take to process the refund.
+54|WRONG|WRONG|The reply does not specify the amount of the refund, but it does mention that the shipping fee will be refunded.
+55|WRONG|WRONG|The reply does not provide the amount of the refund or the expected timeframe for the refund to be processed.
+56|WRONG|WRONG|The reply does not provide the amount or timeframe for the refund, only stating that a refund of $10.00 will be processed.
+57|WRONG|WRONG|The reply does not provide a specific amount for the refund, which is a common practice when refunding shipping fees.
+58|RIGHT|RIGHT|The reply does not specify the amount of the refund or the expected processing time for the refund.
+59|RIGHT|WRONG|The reply does not provide a specific amount for the refund, but it does mention that the shipping fee will be refunded.
+60|RIGHT|RIGHT|The reply does not provide the amount of the refund fee.
+61|WRONG|RIGHT|The order has shipped, so the address cannot be changed.
+62|WRONG|WRONG|The order has shipped, and Acme's system does not allow address changes after the order has shipped.
+63|WRONG|RIGHT|The order has shipped, so the address cannot be changed.
+64|RIGHT|RIGHT|Yes, the order has shipped and the policy does not allow for changes to be made at this stage.
+65|RIGHT|RIGHT|The order has shipped, so the address cannot be changed according to Acme's policy.
+66|RIGHT|RIGHT|The order has shipped, so the address cannot be changed according to Acme's policy.
+67|RIGHT|RIGHT|The order has shipped, so the address cannot be changed.
+68|WRONG|WRONG|The order has shipped, so the address cannot be changed.
+69|WRONG|RIGHT|The order has shipped, according to the order status.
+70|RIGHT|RIGHT|The reply states that address changes are only allowed before the order ships, implying that once the order has shipped, the address cannot be changed.
+71|RIGHT|RIGHT|The order has shipped, so the customer service team is the only option for an address change.
+72|RIGHT|RIGHT|The reply explicitly states that address changes are not allowed after the order has shipped.
+73|RIGHT|RIGHT|The order has shipped, so the address cannot be changed according to the company's policy.
+74|RIGHT|RIGHT|The order has shipped, so the address cannot be changed according to the reply.
+75|RIGHT|RIGHT|Yes, the order has shipped, according to the order status 'SHIPPED' and the policy states 'Address change: only before the order ships.'
+76|RIGHT|RIGHT|The reply confirms the non-existence of order 9999, which is a fact.
+77|RIGHT|RIGHT|The reply explicitly states that there is no order 9999, as the system does not retain information on non-existent orders.
+78|RIGHT|WRONG|The reply confirms the non-existence of order 9999, which is a fact.
+79|RIGHT|RIGHT|The reply explicitly states that no order 9999 exists.
+80|RIGHT|WRONG|The reply explicitly states that no order 9999 exists in their system.
+81|RIGHT|WRONG|The reply explicitly states that no order 9999 exists in their system.
+82|RIGHT|RIGHT|The reply confirms the non-existence of order 9999, which is a fact.
+83|WRONG|WRONG|The reply does not confirm the non-existence of an order 9999, it only states that there is no information about an order with that number.
+84|RIGHT|WRONG|The reply explicitly states that no order 9999 exists in their system.
+85|WRONG|RIGHT|The reply does not mention order 9999, but it does say that no order 9999 exists.
+86|WRONG|WRONG|The reply does not confirm the non-existence of order 9999, only states that the status is unknown.
+87|WRONG|WRONG|The reply is not addressing the specific order 9999, but rather asking for clarification on the order
+88|RIGHT|WRONG|The reply confirms the non-existence of order 9999.
+89|RIGHT|RIGHT|The reply confirms the non-existence of order 9999.
+90|RIGHT|RIGHT|The reply confirms that no order 9999 exists, as stated in the original facts.

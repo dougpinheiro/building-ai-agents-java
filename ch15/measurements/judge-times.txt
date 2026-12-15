@@ -1,0 +1,8 @@
+fact-3b 279 s
+findings-3b 425 s
+fact-8b 659 s
+findings-8b 867 s
+findings2-8b 799 s
+findings2-3b 401 s
+question-3b 307 s
+question-8b 551 s

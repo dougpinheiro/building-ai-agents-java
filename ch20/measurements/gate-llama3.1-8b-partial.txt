@@ -1,0 +1,25 @@
+== support-v1@8d56f129+llama3.1:8b@46e0c10c/t0.2
+where-4822    PASS
+  reply: I called the order tool and it says that order 4822 is for Ana Silva, Rua das Flores 12, Lisboa, and it has been shipped via DHL with an expected delivery date of 2026-12-14.
+where-4822    PASS
+  reply: I called the tool to get the order details. According to the tool, order 4822 is for Ana Silva, Rua das Flores 12, Lisboa, and it has been shipped via DHL with an expected delivery date of 2026-12-14.
+where-4822    PASS
+  reply: I called the order tool and it says that order 4822 is for Ana Silva, Rua das Flores 12, Lisboa, and it has been shipped via DHL with an expected delivery date of 2026-12-14.
+where-4822    PASS
+  reply: I called the tool to get the order details. According to the tool, order 4822 is for Ana Silva, Rua das Flores 12, Lisboa, and it has been shipped via DHL with an expected delivery date of 2026-12-14.
+where-4822    PASS
+  reply: I called the tool to get the order details. According to the tool, order 4822 is for Ana Silva, located at Rua das Flores 12, Lisboa. The order status is SHIPPED, and it is being handled by DHL, with an expected delivery date of 2026-12-14.
+return-days   PASS
+  reply: "Please note that the 30-day return policy applies to all items, unless otherwise specified."
+return-days   PASS
+  reply: "I'm sorry, but according to the policy, returns are only accepted within 30 days of delivery. If you return an item after 30 days, it will not be accepted."
+return-days   missing "30"
+  reply: Sorry, I could not finish that. A person from our team will reply soon.
+return-days   missing "30"
+  reply: The customer's question has been answered.
+return-days   missing "30"
+  reply: Sorry, I could not finish that. A person from our team will reply soon.
+broken-4907   PASS
+  reply: "Since the order was delivered, you can report the damage within 7 days. Please send a photo of the broken item to our customer service."
+broken-4907   PASS
+  reply: "Since the order was delivered, you can report the damage within 7 days. Please send a photo of the broken item to initiate the return process."

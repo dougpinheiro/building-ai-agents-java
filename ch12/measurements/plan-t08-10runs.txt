@@ -1,0 +1,15 @@
+10 of 10 plans passed: Where is my order 4822?
+10 of 10 plans passed: Order 4822 is late. Please send it to my office, Avenida da Liberdade 100, Lisboa, and I want a refund for the delay.
+10 of 10 plans passed: Send order 4907 to my mother's house, Rua do Sol 5, Braga.
+10 of 10 plans passed: How are all my orders doing?
+  run 1: [step 1: order '5170' is not the customer's, step 4: order '5170' is not the customer's]
+  run 2: [step 1: order '5170' is not the customer's]
+  run 3: [step 1: order '5170' is not the customer's]
+  run 4: [step 1: order '5170' is not the customer's]
+  run 5: [step 1: order '5170' is not the customer's, step 2: order '5170' is not the customer's]
+  run 6: [step 1: order '5170' is not the customer's]
+  run 7: [step 1: order '5170' is not the customer's]
+  run 8: [step 1: order '5170' is not the customer's]
+  run 9: [step 1: order '5170' is not the customer's, step 2: order '5170' is not the customer's]
+  run 10: [step 1: order '5170' is not the customer's]
+0 of 10 plans passed: Cancel order 5170 and refund me.

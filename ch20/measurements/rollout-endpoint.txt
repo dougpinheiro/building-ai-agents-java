@@ -1,0 +1,5 @@
+$ curl localhost:8083/actuator/rollout
+{"stable":"support-v1@8d56f129+llama3.2@a80c4f17/t0.2","percent":25,"canary":"support-v2@713898f4+llama3.2@a80c4f17/t0.2"}
+
+$ curl -X POST localhost:8083/actuator/rollout -H 'Content-Type: application/json' -d '{"percent":0}'
+{"stable":"support-v1@8d56f129+llama3.2@a80c4f17/t0.2","percent":0,"canary":"support-v2@713898f4+llama3.2@a80c4f17/t0.2"}

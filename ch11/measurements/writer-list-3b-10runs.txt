@@ -1,0 +1,28 @@
+Round 1: Dear valued customer,
+
+We apologize for the delay in Order 4822. The order left our Porto hub on 11 Dec and is currently in transit. Our new delivery date is 14 Dec. We understand your frustration and will ensure that the billing team reviews your request for a refund as soon as possible after you open a ticket. We appreciate your patience and understanding.
+
+Sincerely, Acme Logistics
+  problems: [it does not answer the customer's question (the customer wants a refund, but the reply does not explicitly state whether the refund will be granted), it does not give the order number (the reply mentions 'Order 4822', but does not explicitly state it), it states only the facts given (the reply provides the order number, new delivery date, and the process for refunds), it is polite (the reply uses phrases like 'We apologize', 'We understand', and 'We appreciate' to convey a sense of empathy and appreciation)]
+Round 2: Dear valued customer,
+
+We acknowledge that Order 4822 is currently in transit, having left our Porto hub on 11 Dec. We expect it to be delivered on 14 Dec. Regarding your request for a refund, please note that it will be reviewed by our billing team after a ticket is opened. We will do our best to expedite this process. We appreciate your patience and understanding.
+
+Sincerely, Acme Logistics
+  problems: [it does not answer the customer's question (the customer wants a refund, but the reply does not explicitly state whether the refund will be granted), it does not give the order number (the reply does not mention the order number 4822), it states only the facts given (the reply provides some facts, but also includes a statement about the billing team's review process, which is not a fact), it is not polite (the tone is somewhat impersonal and does not acknowledge the customer's frustration or concern)]
+Round 3: Dear valued customer,
+
+We apologize for the delay with Order 4822, which is currently en route from our Porto hub. We understand your concern and appreciate your patience. We want to assure you that our billing team will review your request for a refund after a ticket is opened. We will make a decision on the refund based on our standard procedures. We appreciate your understanding and will follow up with an update once the refund process is complete.
+
+Sincerely, Acme Logistics
+  problems: [longer than 80 words]
+run 1: to a person after 3 rounds, 41.9 s
+run 2: to a person after 3 rounds, 22.9 s
+run 3: to a person after 3 rounds, 51.6 s
+run 4: to a person after 3 rounds, 37.6 s
+run 5: to a person after 3 rounds, 49.5 s
+run 6: to a person after 3 rounds, 47.5 s
+run 7: to a person after 3 rounds, 45.3 s
+run 8: to a person after 3 rounds, 45.4 s
+run 9: to a person after 3 rounds, 42.0 s
+run 10: to a person after 3 rounds, 36.1 s

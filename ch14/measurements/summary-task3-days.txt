@@ -1,0 +1,6 @@
+crew             right  calls  seconds
+lc4j sequence     1/3    4.0     14.3
+lc4j trimmed      1/3    2.0     10.3
+lc4j supervisor   1/3   11.0     43.4
+spring lead       3/3    6.0     14.5
+spring sequence   1/3    2.0      7.8

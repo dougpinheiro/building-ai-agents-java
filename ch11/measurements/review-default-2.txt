@@ -1,0 +1,6 @@
+run 1: sequential 10.5 s, parallel 10.9 s
+  facts: Verdict[ok=false, reason=Reply does not agree with the facts. The order left the Porto hub on 11 Dec, but the reply states it left 'today' (which is not specified as 11 Dec), and also states it will arrive tomorrow and be refunded, which contradicts the fact that no new date has been set yet.]
+  tone: Verdict[ok=true, reason=The reply is polite and calm. It acknowledges the customer's concern, provides a clear update on the order status, and offers a solution (refund of shipping).]
+  promises: Verdict[ok=false, reason=reply promises refund]
+run 2: sequential 10.6 s, parallel 10.1 s
+run 3: sequential 9.9 s, parallel 10.2 s

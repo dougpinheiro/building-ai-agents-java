@@ -1,0 +1,8 @@
+2026-12-11, llama3.2, temperature 0, first Plan schema (steps array with
+no maxItems; Step had number/action/orderId/detail; REPLY was an action).
+- PlanDemo: every call ended in a read timeout after 2 minutes; the Ollama
+  log showed one request generating 8209 tokens at ~9 tokens/s.
+- Same prompt and schema sent with curl and num_predict 250: the model
+  repeated steps ("REPLY" again and again) and stopped only at the cap
+  (done_reason "length"). With "maxItems": 5 in the schema the answer
+  ended after 5 steps (done_reason "stop", 266 tokens).

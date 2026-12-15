@@ -1,0 +1,13 @@
+layered  v1     pushed  151213173 bytes
+naive    v1     pushed  232722422 bytes
+layered  v2     pushed     122335 bytes
+naive    v2     pushed   48818988 bytes
+
+Layer sizes from docker history (uncompressed, MB):
+  acme/support-agent:0.19.0: total 362.5, base image and setup 309.7
+      dependencies                 52.800
+      spring-boot-loader            0.004
+      snapshot-dependencies       0.004
+      application                   0.029
+  acme/support-agent:naive: total 524.7, base image and setup 471.8
+      fat jar app.jar              52.900

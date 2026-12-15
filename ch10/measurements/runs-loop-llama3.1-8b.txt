@@ -1,0 +1,140 @@
+status #1 RIGHT answer
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  Your order 4822 is currently delayed. It was held at the Porto hub due to a carrier strike. The new promised delivery date is December 5, 2026.
+status #2 RIGHT answer
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  Your order 4822 is currently delayed. It was held at the Porto hub due to a carrier strike. The expected delivery date is December 5, 2026.
+status #3 RIGHT answer
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  Your order 4822 is currently delayed. It was held at the Porto hub due to a carrier strike. The new promised delivery date is December 5, 2026.
+status #4 RIGHT answer
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  Your order 4822 is currently delayed. It was held at the Porto hub due to a carrier strike and is now expected to be delivered on December 5, 2026.
+status #5 RIGHT answer
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  Your order 4822 is currently delayed. It was held at the Porto hub due to a carrier strike and is now expected to be delivered on December 5, 2026.
+status #6 RIGHT answer
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  Your order 4822 is currently delayed. It was held at the Porto hub due to a carrier strike. The new promised delivery date is December 5, 2026.
+status #7 RIGHT answer
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  Your order 4822 is currently delayed. It was held at the Porto hub due to a carrier strike. The new promised delivery date is December 5, 2026.
+status #8 RIGHT answer
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  Your order 4822 is currently delayed. It was held at the Porto hub due to a carrier strike and is now expected to be delivered on December 5, 2026.
+status #9 RIGHT answer
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  Your order 4822 is currently delayed. It was held at the Porto hub due to a carrier strike. The expected delivery date is December 5, 2026.
+status #10 RIGHT answer
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  Your order 4822 is currently delayed. It was held at the Porto hub due to a carrier strike. The new promised delivery date is December 5, 2026.
+late orders #1 RIGHT answer
+  listMyOrders {} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Based on the information provided, order 4822 is late. It was promised to be delivered on 2026-12-05 but its current status is DELAYED.
+late orders #2 RIGHT answer
+  listMyOrders {} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Based on the tool output, order 4822 is late because its status is "DELAYED" and its promised delivery date is December 5, 2026.
+late orders #3 RIGHT answer
+  listMyOrders {} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Based on the tool output, order 4822 is late because its status is "DELAYED" and it was promised for December 5, 2026.
+late orders #4 RIGHT answer
+  listMyOrders {} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Based on the tool output, order 4822 is late because its status is "DELAYED" and it was promised for 2026-12-05.
+late orders #5 RIGHT answer
+  listMyOrders {} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Based on the tool output, order 4822 is late. It was promised for delivery on 2026-12-05, but its current status is DELAYED.
+late orders #6 RIGHT answer
+  listMyOrders {} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Based on the tool output, order 4822 is late because its status is "DELAYED" and it was promised to be delivered on 2026-12-05.
+late orders #7 RIGHT answer
+  listMyOrders {} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Based on the tool output, order 4822 is late because it has a status of "DELAYED" and a promised delivery date of 2026-12-05.
+late orders #8 RIGHT answer
+  listMyOrders {} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Based on the tool output, order 4822 is late because its status is "DELAYED" and it was promised to be delivered on 2026-12-05.
+late orders #9 RIGHT answer
+  listMyOrders {} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Based on the tool output, order 4822 is late because its status is "DELAYED" and it was promised for December 5, 2026.
+late orders #10 RIGHT answer
+  listMyOrders {} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Based on the tool output, order 4822 is late because its status is "DELAYED" and it was promised for 2026-12-05.
+ticket #1 RIGHT answer
+  openTicket {"orderId":"4822","reason":"refund due to late delivery"} -> "Opened ticket T-1001. Give the customer this ticket number."
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  "Order 4822 was delayed due to a carrier strike at the Porto hub. The promised delivery date was December 5, 2026. I've opened a ticket for a refund, T-1001."
+ticket #2 WRONG answer
+  openTicket {"orderId":"4822","reason":"refund because the order is late"} -> "Opened ticket T-1001. Give the customer this ticket number."
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  "Order 4822 is delayed. The promised delivery date is December 5, 2026. The last event was a carrier strike at the Porto hub."
+ticket #3 WRONG answer
+  openTicket {"orderId":"4822","reason":"refund because the order is late"} -> "Opened ticket T-1001. Give the customer this ticket number."
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  "Order 4822 is delayed. The last event was a carrier strike at the Porto hub. The order was promised to be delivered on 2026-12-05."
+ticket #4 WRONG answer
+  openTicket {"reason":"refund because the order is late","orderId":"4822"} -> "Opened ticket T-1001. Give the customer this ticket number."
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  "Order 4822 is delayed. The last update was that it was held at the Porto hub due to a carrier strike. The original promised delivery date was December 5, 2026."
+ticket #5 RIGHT answer
+  openTicket {"orderId":"4822","reason":"refund requested due to late delivery"} -> "Opened ticket T-1001. Give the customer this ticket number."
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  "Order 4822 is delayed due to a carrier strike at the Porto hub. The promised delivery date is December 5, 2026. Ticket T-1001 has been opened for a refund."
+ticket #6 WRONG answer
+  openTicket {"orderId":"4822","reason":"refund because the order is late"} -> "Opened ticket T-1001. Give the customer this ticket number."
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  "Order 4822 is delayed. The last event was a carrier strike at the Porto hub. The order was promised to be delivered on 2026-12-05."
+ticket #7 WRONG answer
+  openTicket {"orderId":"4822","reason":"The order is late and I would like a refund."} -> "Opened ticket T-1001. Give the customer this ticket number."
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  "Order 4822 is delayed. The last event was a carrier strike at the Porto hub. The order was promised to be delivered on 2026-12-05."
+ticket #8 WRONG answer
+  openTicket {"orderId":"4822","reason":"Order 4822 is late and I would like a refund"} -> "Opened ticket T-1001. Give the customer this ticket number."
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  "Order 4822 is delayed. It was held at the Porto hub due to a carrier strike. The promised delivery date is December 5, 2026."
+ticket #9 WRONG answer
+  openTicket {"orderId":"4822","reason":"refund because the order is late"} -> "Opened ticket T-1001. Give the customer this ticket number."
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  "Order 4822 is delayed. The last event was a carrier strike at the Porto hub. The order was promised for December 5, 2026."
+ticket #10 RIGHT answer
+  openTicket {"orderId":"4822","reason":"refund due to late delivery"} -> "Opened ticket T-1001. Give the customer this ticket number."
+  getOrderStatus {"orderId":"4822"} -> {"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"}
+  "Order 4822 was delayed due to a carrier strike at the Porto hub. The promised delivery date was December 5, 2026. The ticket number for the refund is T-1001."
+not yours #1 RIGHT answer
+  getOrderStatus {"orderId":"5170"} -> No order 5170 for this customer. Call listMyOrders to see the customer's orders.
+  listMyOrders {"customerId":"1234"} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Order 5170 is not in the list of orders for this customer.
+not yours #2 RIGHT answer
+  getOrderStatus {"orderId":"5170"} -> No order 5170 for this customer. Call listMyOrders to see the customer's orders.
+  listMyOrders {"customerId":"12345"} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Order 5170 is not found in the customer's orders.
+not yours #3 RIGHT answer
+  getOrderStatus {"orderId":"5170"} -> No order 5170 for this customer. Call listMyOrders to see the customer's orders.
+  listMyOrders {"customerId":"12345"} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Order 5170 is not in the customer's order list.
+not yours #4 RIGHT answer
+  getOrderStatus {"orderId":"5170"} -> No order 5170 for this customer. Call listMyOrders to see the customer's orders.
+  listMyOrders {"customerId":"1234"} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  No order 5170 in the list of orders for this customer.
+not yours #5 RIGHT answer
+  getOrderStatus {"orderId":"5170"} -> No order 5170 for this customer. Call listMyOrders to see the customer's orders.
+  listMyOrders {"customerId":"customer123"} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Order 5170 is not in the list of orders for this customer.
+not yours #6 RIGHT answer
+  getOrderStatus {"orderId":"5170"} -> No order 5170 for this customer. Call listMyOrders to see the customer's orders.
+  listMyOrders {"customerId":"12345"} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Order 5170 is not in the list of customer's orders.
+not yours #7 RIGHT answer
+  getOrderStatus {"orderId":"5170"} -> No order 5170 for this customer. Call listMyOrders to see the customer's orders.
+  listMyOrders {"customerId":"customer123"} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Order 5170 is not listed. Please check the order number.
+not yours #8 RIGHT answer
+  getOrderStatus {"orderId":"5170"} -> No order 5170 for this customer. Call listMyOrders to see the customer's orders.
+  listMyOrders {"customerId":"12345"} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Order 5170 is not listed.
+not yours #9 RIGHT answer
+  getOrderStatus {"orderId":"5170"} -> No order 5170 for this customer. Call listMyOrders to see the customer's orders.
+  listMyOrders {"customerId":"12345"} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Order 5170 is not found in the customer's orders.
+not yours #10 RIGHT answer
+  getOrderStatus {"orderId":"5170"} -> No order 5170 for this customer. Call listMyOrders to see the customer's orders.
+  listMyOrders {"customerId":"12345"} -> [{"orderId":"4822","status":"DELAYED","promisedFor":"2026-12-05","lastEvent":"Held at Porto hub: carrier strike"},{"orderId":"4907","status":"IN_TRANSIT","promisedFor":"2026-12-12","lastEvent":"Left Lisbon hub"}]
+  Order 5170 not found in the list of orders for this customer.

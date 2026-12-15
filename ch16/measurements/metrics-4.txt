@@ -1,0 +1,21 @@
+request                 ms  calls  tokens in/out  tools  cost USD
+Where is order 4822?     4777     2     438/58        1  0.000067
+How many days do I hav   9352     5     820/110       2  0.000126
+Order 4907 arrived bro   6751     3     580/71        1  0.000086
+Order 5100 is late. Wi  11010     4     840/127       2  0.000135
+Please change the deli   5328     2     446/62        1  0.000069
+Where is order 9999?     2627     2     410/33        1  0.000054
+Where is order 4822?     4322     2     438/50        1  0.000064
+How many days do I hav   7958     5     820/104       2  0.000124
+Order 4907 arrived bro   6194     3     579/70        1  0.000086
+Order 5100 is late. Wi   9025     3     585/110       1  0.000103
+Please change the deli   4007     2     446/50        1  0.000065
+Where is order 9999?     2749     2     410/32        1  0.000054
+
+gen_ai.client.operation [gen_ai.operation.name=chat, gen_ai.request.model=llama3.2, gen_ai.response.model=llama3.2]: count=35 mean=2114 ms max=4734 ms
+spring.ai.tool [gen_ai.operation.name=execute_tool, spring.ai.kind=tool_call, spring.ai.tool.definition.name=askPolicyAgent, spring.ai.tool.type=function]: count=8 mean=1656 ms max=2481 ms
+spring.ai.tool [gen_ai.operation.name=execute_tool, spring.ai.kind=tool_call, spring.ai.tool.definition.name=getOrder, spring.ai.tool.type=function]: count=7 mean=2 ms max=4 ms
+gen_ai.client.token.usage [gen_ai.operation.name=chat, gen_ai.request.model=llama3.2, gen_ai.response.model=llama3.2, gen_ai.token.type=input]: 6812.000000
+gen_ai.client.token.usage [gen_ai.operation.name=chat, gen_ai.request.model=llama3.2, gen_ai.response.model=llama3.2, gen_ai.token.type=total]: 7689.000000
+gen_ai.client.token.usage [gen_ai.operation.name=chat, gen_ai.request.model=llama3.2, gen_ai.response.model=llama3.2, gen_ai.token.type=output]: 877.000000
+acme.llm.cost [currency=USD, model=llama3.2]: 0.001032

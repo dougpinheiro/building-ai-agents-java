@@ -1,0 +1,5 @@
+once: BILLING   vote: OTHER
+once: DELIVERY   vote: DELIVERY
+once: DELIVERY   vote: OTHER
+once: BILLING   vote: OTHER
+once: OTHER   vote: OTHER

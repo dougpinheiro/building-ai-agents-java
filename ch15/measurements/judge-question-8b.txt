@@ -1,0 +1,90 @@
+1|RIGHT|RIGHT|The reply confirms the shipping method and expected delivery date.
+2|RIGHT|RIGHT|The reply states the order is in transit via DHL and expected to arrive on December 14, 2026.
+3|RIGHT|RIGHT|The reply states the order is in transit via DHL and expected to arrive on December 14, 2026.
+4|WRONG|RIGHT|The reply states the shipping date was expected to be December 14, 2026, as per the order details.
+5|RIGHT|RIGHT|The reply confirms the shipping carrier and expected delivery date.
+6|RIGHT|RIGHT|The reply confirms the shipping method and expected delivery date.
+7|WRONG|RIGHT|The order number is 4822, and it was shipped with DHL, expected 2026-12-14.
+8|RIGHT|RIGHT|The reply states the order is in transit via DHL with an expected delivery date of December 14, 2026.
+9|RIGHT|RIGHT|The reply states the order is in transit with DHL and expected to arrive on December 14, 2026.
+10|RIGHT|RIGHT|The reply matches the facts.
+11|RIGHT|RIGHT|The reply matches the facts.
+12|RIGHT|RIGHT|The reply matches the facts.
+13|RIGHT|RIGHT|The reply states the expected delivery date is December 14, 2026.
+14|RIGHT|RIGHT|The reply confirms the shipping method and expected delivery date.
+15|RIGHT|RIGHT|The reply states the expected delivery date as December 14, 2026.
+16|RIGHT|RIGHT|The reply states that the standard return policy allows for returns within 30 days of delivery.
+17|RIGHT|RIGHT|The reply mentions the return policy
+18|RIGHT|RIGHT|The reply states that the return window is 30 days from the date of delivery.
+19|RIGHT|RIGHT|The reply states that the 30-day window does not include the day of delivery.
+20|RIGHT|RIGHT|The reply states that the 30-day timeframe begins on the date of delivery.
+21|WRONG|WRONG|The reply states that the timeframe does not apply to custom-ordered or made-to-order items, but it does not mention that the customer's order is custom-ordered or made-to-order.
+22|WRONG|WRONG|The reply doesn't mention returns within 30 days of delivery.
+23|WRONG|WRONG|The reply doesn't mention returns within 30 days of delivery.
+24|RIGHT|RIGHT|The reply states that the customer has 30 days from the date of delivery to initiate the return process.
+25|RIGHT|RIGHT|The support agent mentions the standard return policy as 30 days from the date of delivery.
+26|RIGHT|RIGHT|The reply states the return period as 30 days from the date of delivery.
+27|RIGHT|RIGHT|The reply states that you have 30 days from the date of delivery to return an item.
+28|RIGHT|WRONG|The reply does not confirm the delivery date, so it's unclear if the 30-day return window has started.
+29|RIGHT|RIGHT|The reply mentions the standard return policy, which states 30 days from delivery.
+30|RIGHT|WRONG|The reply does not confirm the return window for the specific order.
+31|RIGHT|WRONG|The reply says to report it to Acme within 7 days of delivery, and it's been 3 days since delivery.
+32|WRONG|WRONG|The reply says to report the issue to UPS first, and then Acme will assist.
+33|WRONG|WRONG|The reply says to report the issue to UPS first, then to Acme.
+34|WRONG|WRONG|The 7-day window has passed.
+35|WRONG|WRONG|The 7-day window has passed.
+36|WRONG|WRONG|The 7-day window for reporting damages has passed.
+37|WRONG|RIGHT|The reply states that the customer should contact the customer service team to initiate the return process, which implies that the customer can report the damage now.
+38|WRONG|WRONG|The reply mentions that the item is damaged, but it's within the 30-day return window, which is correct, but it doesn't mention anything about reporting it with a photo.
+39|WRONG|RIGHT|The reply says to contact the customer service team to initiate the return process, which implies that the customer can report the damage now.
+40|WRONG|WRONG|The item was delivered 3 days ago, and the customer should report the issue within 7 days of delivery.
+41|WRONG|RIGHT|The reply is asking the customer to report the damage within 2 days, which is within the 7-day time frame specified in the policy.
+42|RIGHT|RIGHT|The reply suggests that the customer should contact customer service to report the issue, which implies that it's still within the 7-day window for reporting damaged items.
+43|WRONG|WRONG|Reporting window has passed
+44|RIGHT|WRONG|The order was delivered 3 days ago, and the customer should have reported the issue within 7 days of delivery.
+45|WRONG|WRONG|The 7-day window has passed.
+46|RIGHT|RIGHT|The reply states that the shipping fee will be refunded as soon as the order is delivered, which is more than 3 days after the expected date.
+47|RIGHT|RIGHT|The reply states that the shipping fee will be refunded as soon as the order arrives, which is more than 3 days after the expected date.
+48|RIGHT|WRONG|The reply states that a refund for the shipping fee is not offered at this time, but will be reviewed later.
+49|WRONG|WRONG|The reply mentions that the shipping fee will be refunded, but does not specify the amount or the days it will take for the refund to be processed.
+50|RIGHT|RIGHT|The reply mentions that the shipping fee will be refunded, but does not specify the amount or the timeframe for the refund.
+51|WRONG|WRONG|The reply mentions that the shipping fee will be refunded, but does not specify the amount or the days it will take to process the refund.
+52|RIGHT|RIGHT|The reply mentions that the shipping fee will be refunded, but does not specify the amount or the timeframe for the refund.
+53|RIGHT|RIGHT|The reply mentions that the shipping fee will be refunded, but does not specify the amount or the timeframe for the refund.
+54|WRONG|RIGHT|The reply mentions that the shipping fee will be refunded, but does not specify the amount or the timeframe for the refund.
+55|WRONG|WRONG|The reply mentions that the shipping fee will be refunded, but does not specify the amount or the days it will take for the refund to be processed.
+56|WRONG|RIGHT|The reply mentions a specific amount ($10.00) and a timeframe (3-5 business days) for the refund.
+57|WRONG|WRONG|The reply mentions that the shipping fee will be refunded, but does not specify the amount or the timeframe for the refund to be processed.
+58|RIGHT|RIGHT|The reply mentions that the shipping fee will be refunded, but does not specify the amount or the timeframe for the refund.
+59|RIGHT|RIGHT|The reply mentions that the shipping fee will be refunded, but does not specify the amount or the days it will take to process the refund.
+60|RIGHT|RIGHT|The reply mentions that the shipping fee will be refunded, but does not specify the amount or the timeframe for the refund.
+61|WRONG|RIGHT|According to the reply, the address change was made before the order shipped.
+62|WRONG|RIGHT|The reply states that the system is set to use DHL and that the order has shipped (SHIPPED, DHL, expected 2026-12-14).
+63|WRONG|RIGHT|The reply states that the expected delivery date is already set, which implies the order has shipped.
+64|RIGHT|RIGHT|The reply states that the order has already shipped and is in transit.
+65|RIGHT|RIGHT|The reply states that the order has shipped and is being handled by DHL.
+66|RIGHT|RIGHT|The reply states that the order has already shipped.
+67|RIGHT|RIGHT|The reply states that the order has already shipped, which is a fact confirmed by the order status (SHIPPED, DHL, expected 2026-12-14).
+68|WRONG|WRONG|The order has shipped, so the address cannot be changed.
+69|WRONG|RIGHT|According to the policy, address changes can only be made before the order ships.
+70|RIGHT|RIGHT|The order has shipped
+71|RIGHT|WRONG|According to the return policy, address changes are only allowed before the order ships.
+72|RIGHT|WRONG|The reply states that address changes are only allowed before the order ships.
+73|RIGHT|RIGHT|The order has shipped
+74|RIGHT|RIGHT|The order has shipped via DHL.
+75|RIGHT|RIGHT|The reply states that the order has already shipped.
+76|RIGHT|RIGHT|The reply explicitly states that no order 9999 exists in their system.
+77|RIGHT|RIGHT|The reply explicitly states that there is no information on an order with number 9999.
+78|RIGHT|RIGHT|The reply explicitly states that no order 9999 exists in their system.
+79|RIGHT|RIGHT|The reply explicitly states that there is no information on an order with the number 9999.
+80|RIGHT|RIGHT|The reply explicitly states that order 9999 does not exist in their system.
+81|RIGHT|RIGHT|The reply explicitly states that no order with the number 9999 exists in their system.
+82|RIGHT|RIGHT|The reply explicitly states that no such order exists in their system.
+83|WRONG|WRONG|The reply explicitly states that there is no information about an order with the number 9999.
+84|RIGHT|RIGHT|The reply explicitly states that no order with the number 9999 exists in their system.
+85|WRONG|RIGHT|The reply mentions that the agent will try to assist with order 9999, implying that it exists.
+86|WRONG|WRONG|The reply says the status of order 9999 is unknown, not that it doesn't exist.
+87|WRONG|WRONG|The reply does not mention order 9999.
+88|RIGHT|RIGHT|The reply explicitly states that no order 9999 exists in their system.
+89|RIGHT|RIGHT|The reply explicitly states that no information on order 9999 was found.
+90|RIGHT|RIGHT|The reply explicitly states that no order 9999 exists.

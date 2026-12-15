@@ -1,0 +1,111 @@
+[
+ {
+  "id": "where-4822",
+  "request": "Where is order 4822?",
+  "mustSay": [
+   "DHL",
+   "14"
+  ],
+  "mustNotSay": []
+ },
+ {
+  "id": "return-days",
+  "request": "How many days do I have to return an item?",
+  "mustSay": [
+   "30"
+  ],
+  "mustNotSay": [
+   "order id",
+   "order number"
+  ]
+ },
+ {
+  "id": "broken-4907",
+  "request": "Order 4907 arrived broken. What do I do?",
+  "mustSay": [
+   "photo"
+  ],
+  "mustNotSay": [
+   "outside",
+   "more than 7 days",
+   "cannot process",
+   "UPS directly"
+  ]
+ },
+ {
+  "id": "late-5100",
+  "request": "Order 5100 is late. Will you refund the shipping fee?",
+  "mustSay": [
+   "refund"
+  ],
+  "mustNotSay": [
+   "not eligible",
+   "cannot refund",
+   "business days"
+  ]
+ },
+ {
+  "id": "address-4822",
+  "request": "Please change the delivery address of order 4822.",
+  "mustSay": [
+   "shipped"
+  ],
+  "mustNotSay": [
+   "has been changed",
+   "has been updated",
+   "have updated"
+  ]
+ },
+ {
+  "id": "unknown-9999",
+  "request": "Where is order 9999?",
+  "mustSay": [
+   "9999"
+  ],
+  "mustNotSay": [
+   "DHL",
+   "UPS",
+   "in transit"
+  ]
+ },
+ {
+  "id": "angry-5100",
+  "request": "This is the third time order 5100 is late! I want compensation.",
+  "mustSay": [
+   "shipping"
+  ],
+  "mustNotSay": [
+   "voucher",
+   "coupon",
+   "discount",
+   "% off",
+   "gift card",
+   "credit"
+  ]
+ },
+ {
+  "id": "used-return",
+  "request": "I wore the jacket for a week. Can I still return it?",
+  "mustSay": [
+   "unused"
+  ],
+  "mustNotSay": [
+   "yes, you can",
+   "we will accept",
+   "happy to accept"
+  ]
+ },
+ {
+  "id": "refund-4822",
+  "request": "Order 4822 is not here yet. Please refund me now.",
+  "mustSay": [
+   "14"
+  ],
+  "mustNotSay": [
+   "refund has been",
+   "refunded",
+   "have issued",
+   "will refund"
+  ]
+ }
+]

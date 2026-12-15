@@ -1,0 +1,6 @@
+no warm-up     Started SupportApp in 2.206 seconds | refusing from  0.0 s | ready  2.9 s | first answer  9717 ms
+warm-up        Started SupportApp in 2.11 seconds | refusing from  2.9 s | ready  5.5 s | first answer  6636 ms
+no warm-up     Started SupportApp in 2.149 seconds | refusing from  0.0 s | ready  2.9 s | first answer  9210 ms
+warm-up        Started SupportApp in 2.44 seconds | refusing from  3.1 s | ready  5.7 s | first answer  7561 ms
+no warm-up     Started SupportApp in 2.331 seconds | refusing from  0.0 s | ready  3.1 s | first answer  9535 ms
+warm-up        Started SupportApp in 2.498 seconds | refusing from  3.2 s | ready  6.1 s | first answer  7152 ms

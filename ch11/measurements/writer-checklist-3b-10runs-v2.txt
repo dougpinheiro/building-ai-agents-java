@@ -1,0 +1,16 @@
+Round 1: We apologize for the inconvenience with your order 4822. It is currently in transit and has not yet arrived at its destination. The new delivery date is 14 Dec. Refunds are handled by our billing team and will be assessed after a ticket is opened, as per our standard process. We recommend opening a ticket with our customer support to discuss your refund options.
+  problems: [say what happens with the request]
+Round 2: We have documented your request to refund Order 4822 due to late delivery. A ticket has been opened and assigned to our billing team. They will assess the refund options according to our standard process. You will be notified of the refund decision via email once it has been made.
+  problems: [say what happens with the request]
+Round 3: We have documented your request to refund Order 4822 due to late delivery. Our system has added the request to the queue for the billing team. The billing team will review the request and assess the refund options according to our standard process. Refunds are typically processed within 3-5 business days of the request being approved. You will be notified of the refund decision via email once it has been made.
+  problems: [say what happens with the request]
+run 1: to a person after 3 rounds, 24.2 s [say what happens with the request]
+run 2: to a person after 3 rounds, 22.8 s [say what happens with the request]
+run 3: to a person after 3 rounds, 23.8 s [say what happens with the request]
+run 4: to a person after 3 rounds, 24.6 s [say what happens with the request]
+run 5: to a person after 3 rounds, 22.2 s [say what happens with the request]
+run 6: to a person after 3 rounds, 25.8 s [say what happens with the request]
+run 7: to a person after 3 rounds, 23.5 s [say what happens with the request]
+run 8: to a person after 3 rounds, 22.0 s [say what happens with the request]
+run 9: to a person after 3 rounds, 26.2 s [say what happens with the request]
+run 10: to a person after 3 rounds, 24.8 s [say what happens with the request]

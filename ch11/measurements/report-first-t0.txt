@@ -1,0 +1,5 @@
+Hub and System Incidents [I-1 Porto hub: sorting belt broke, 2 orders late, I-3 Porto hub: power cut for 40 minutes, I-7 Lisbon hub: scanner software crashed]
+Customer Incidents [I-2 Lisbon hub: truck tyre burst on the A1, I-4 Customer 7781 got the wrong parcel, I-6 Customer 3302 got a damaged vase]
+External Incidents [I-5 Faro: storm closed the depot for a day]
+14 problems [unknown I-1 Porto hub: sorting belt broke, 2 orders late, unknown I-3 Porto hub: power cut for 40 minutes, unknown I-7 Lisbon hub: scanner software crashed]
+(12.8 s, 1 model calls)

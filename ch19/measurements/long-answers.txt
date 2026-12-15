@@ -1,0 +1,9 @@
+Calibration for shutdown.sh (llama3.2, warm, temperature 0.2), millis and words of the answer:
+"Write a detailed, numbered guide to every rule in the Acme support policy, with one example for each rule."
+32873 205
+31582 231
+18502 130
+"... For each rule give two worked examples and a short FAQ."
+131950 594
+124763 421
+188022 775

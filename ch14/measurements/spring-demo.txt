@@ -1,0 +1,9 @@
+SEQUENCE: Dear Customer,
+
+Thank you for reaching out about the damaged order 4907. Since the order was delivered on 2026-12-08, it is outside of the 7-day reporting window. We cannot process a refund or replacement at this time. Please contact our customer service team to discuss possible alternatives, if any.
+
+Sincerely,
+Acme Customer Service
+model calls: 2
+LEAD: "Since your order 4907 arrived broken, please report it to us within the next 2 days. Please provide a photo of the broken item and we will process a replacement or refund as per our policy."
+model calls: 6

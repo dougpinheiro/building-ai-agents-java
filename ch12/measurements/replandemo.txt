@@ -1,0 +1,4 @@
+plan 0, step 1. CHANGE_ADDRESS FAILED: Order 4907 is OUT_FOR_DELIVERY; the address can no longer be changed.
+plan 1, step 1. CHECK_STATUS ok: order 4907 is OUT_FOR_DELIVERY
+plan 1, step 2. OPEN_TICKET ok: opened ticket T-1001
+DONE after 1 new plan(s): Ticket T-1001. Order 4907 is OUT_FOR_DELIVERY.

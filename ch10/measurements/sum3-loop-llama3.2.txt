@@ -1,0 +1,5 @@
+Version: loop, llama3.2
+status       10/10 right, 2.0 model calls, 5.8 s on average
+late orders  10/10 right, 3.1 model calls, 6.6 s on average
+ticket       10/10 right, 2.0 model calls, 5.3 s on average
+not yours    10/10 right, 2.9 model calls, 4.5 s on average

@@ -1,0 +1,4 @@
+# The first Dockerfile most of us write. It works, but...
+FROM eclipse-temurin:21-jdk-noble
+COPY target/deploy-*.jar app.jar
+ENTRYPOINT java -jar app.jar

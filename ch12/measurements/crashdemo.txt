@@ -1,0 +1,7 @@
+crashed: power cut
+saved steps: 2 of 3
+1. CHECK_STATUS order 4822 is HELD_AT_HUB
+2. CHANGE_ADDRESS order 4822 goes to Avenida da Liberdade 100, Lisboa
+3. OPEN_TICKET opened ticket T-1001
+tickets: [Ticket[id=T-1001, orderId=4822, reason=I want a refund for the delay of order 4822]]
+DONE: Ticket T-1001. Order 4822 is HELD_AT_HUB. Order 4822 has been sent to Avenida da Liberdade 100, Lisboa. A refund for the delay has been processed.

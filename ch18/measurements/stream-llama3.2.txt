@@ -1,0 +1,10 @@
+first=648 ms whole=1796 ms chars=44 | How long does standard delivery take to Madeira?
+first=289 ms whole=1878 ms chars=85 | Can I change my delivery address?
+first=315 ms whole=8104 ms chars=388 | My order is 5 days late. What happens?
+first=261 ms whole=1078 ms chars=57 | Can I return opened software?
+first=299 ms whole=16568 ms chars=862 | How do I report a damaged item?
+first=242 ms whole=957 ms chars=44 | Do you accept MB WAY?
+first=262 ms whole=4439 ms chars=234 | When is support open?
+first=273 ms whole=3847 ms chars=160 | Is express delivery available?
+first=243 ms whole=3197 ms chars=181 | Who handles warranty claims?
+first=280 ms whole=4426 ms chars=240 | Can you change the name on my invoice?

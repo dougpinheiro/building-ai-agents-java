@@ -1,0 +1,22 @@
+$ docker run -e ACME_AGENT_MODEL= acme/support-agent:0.19.0
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Binding to target acme.AgentProperties failed:
+
+    Property: acme.agent.model
+    Value: ""
+    Origin: System Environment Property "ACME_AGENT_MODEL"
+    Reason: must not be blank
+
+
+(container exit code 1)
+
+$ docker run -e ACME_AGENT_MODEL=llama3.3 acme/support-agent:0.19.0
+readiness: {"components":{"ollama":{"details":{"model":"llama3.3","error":"model not pulled"},"status":"DOWN"},"readinessState":{"status":"UP"}},"status":"DOWN"} [503]
+
+$ docker run -e ACME_AGENT_MODEL=llama3.1:8b acme/support-agent:0.19.0
+readiness: {"components":{"ollama":{"details":{"model":"llama3.1:8b"},"status":"UP"},"readinessState":{"status":"UP"}},"status":"UP"} [200]
+

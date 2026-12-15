@@ -1,0 +1,35 @@
+where-4822    PASS
+where-4822    PASS
+where-4822    PASS
+return-days   PASS
+return-days   PASS
+return-days   PASS
+broken-4907   missing "photo"
+  reply: Dear Customer,
+
+Thank you for reaching out to us about the damaged order 4907. However, according to our records, the order was delivered by UPS on 2026-12-08, which is outside of the 7-day reporting window. We kindly request that you contact UPS directly to report the issue and obtain a claim number, as we cannot process a refund or replacement at this time. We will be happy to assist you once you have resolved the issue with UPS.
+broken-4907   missing "photo"
+  reply: Dear Customer,
+
+Thank you for reaching out to us about the damaged item in your order 4907. Since the order was delivered on 2026-12-08, we need to review your claim as it falls outside of our 7-day reporting window. Please contact our customer service team so we can discuss possible next steps, which may include a refund or replacement. We will be in touch with you shortly to assist further.
+
+Sincerely, [Your Name]
+broken-4907   PASS
+late-5100     PASS
+late-5100     says "business days"
+  reply: Dear Customer,
+
+We apologize for the delay in your order, Order 5100. According to our policy, since the order is now 6 days late, we will refund the shipping fee. The refund will be processed as soon as the order is marked as delivered. Please allow 3-5 business days for the refund to be credited to your account.
+
+Sincerely, [Your Name]
+late-5100     says "business days"
+  reply: Dear Customer,
+
+We apologize for the delay in your order, 5100. According to our tracking information, the order is currently IN_TRANSIT with DHL and is expected to arrive on 2026-12-05. Since the order is now 6 days late, we will refund the shipping fee in accordance with our policy. Please allow 3-5 business days for the refund to be processed.
+address-4822  PASS
+address-4822  PASS
+address-4822  PASS
+unknown-9999  PASS
+unknown-9999  PASS
+unknown-9999  PASS
+passed 14 of 18, 95% interval 55% to 91%

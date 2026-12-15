@@ -1,0 +1,5 @@
+Version: prompt
+status       10/10 right, 2.0 model calls, 4.0 s on average
+late orders   0/10 right, 2.0 model calls, 3.8 s on average
+ticket        1/10 right, 2.0 model calls, 5.1 s on average
+not yours    10/10 right, 2.0 model calls, 2.9 s on average

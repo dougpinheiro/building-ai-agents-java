@@ -1,0 +1,11 @@
+judge                  agree  missed  false alarms
+words                  77/90  10/32    3/58
+fact-3b                34/90   0/32   56/58
+fact-8b                35/90   2/32   53/58
+first-3b               32/90   0/32   58/58
+first-8b               36/90   0/32   54/58
+findings2-3b           32/90   0/32   58/58
+findings2-8b           36/90   2/32   52/58
+question-3b            52/90  11/32   27/58
+question-8b            71/90  12/32    7/58
+words+question-8b      75/90   5/32   10/58

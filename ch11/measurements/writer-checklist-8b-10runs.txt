@@ -1,0 +1,12 @@
+Round 1: Our order 4822 is currently in transit from the Porto hub. It was shipped on December 11th and is now scheduled to arrive on December 14th. Refunds for late orders are reviewed by our billing team after a ticket is opened. Please create a ticket to initiate the refund process, and we will assist you further.
+  problems: []
+run 1: passed after 1 rounds, 76.2 s
+run 2: to a person after 3 rounds, 39.0 s [remove what the facts do not say]
+run 3: to a person after 3 rounds, 22.1 s [no order number 4822]
+run 4: to a person after 3 rounds, 33.2 s [remove what the facts do not say]
+run 5: passed after 3 rounds, 31.6 s
+run 6: passed after 1 rounds, 10.9 s
+run 7: passed after 1 rounds, 10.7 s
+run 8: to a person after 3 rounds, 22.9 s [no order number 4822]
+run 9: to a person after 3 rounds, 30.1 s [remove what the facts do not say]
+run 10: passed after 2 rounds, 19.9 s

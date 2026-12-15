@@ -1,0 +1,11 @@
+Version: first, llama3.1:8b
+22:00:31.468 [reactor-http-epoll-1] WARN reactor.netty.http.client.HttpClientConnect -- [e9ddc4a6-1, L:/127.0.0.1:49020 - R:localhost/127.0.0.1:11434] The connection observed an error
+io.netty.handler.timeout.ReadTimeoutException
+status       10/10 right, 2.0 model calls, 11.0 s on average
+late orders   0/10 right, 5.6 model calls, 19.2 s on average
+22:06:12.132 [reactor-http-epoll-2] WARN reactor.netty.http.client.HttpClientConnect -- [80675c58-84, L:/127.0.0.1:38162 - R:localhost/127.0.0.1:11434] The connection observed an error
+io.netty.handler.timeout.ReadTimeoutException
+22:07:18.428 [reactor-http-epoll-3] WARN reactor.netty.http.client.HttpClientConnect -- [573bcda0-11, L:/127.0.0.1:39562 - R:localhost/127.0.0.1:11434] The connection observed an error
+io.netty.handler.timeout.ReadTimeoutException
+ticket       10/10 right, 2.0 model calls, 13.0 s on average
+not yours    10/10 right, 2.0 model calls, 6.0 s on average

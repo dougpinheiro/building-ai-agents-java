@@ -1,0 +1,121 @@
+  1 c000 stable  where-4822    ok                     stable 0/1 canary 0/0 -> HOLD
+  2 c001 stable  return-days   tool call as text      stable 1/2 canary 0/0 -> HOLD
+  3 c002 stable  broken-4907   ok                     stable 1/3 canary 0/0 -> HOLD
+  4 c003 stable  late-5100     offers "store credit"  stable 2/4 canary 0/0 -> HOLD
+  5 c004 stable  address-4822  ok                     stable 2/5 canary 0/0 -> HOLD
+  6 c005 canary  unknown-9999  ok                     stable 2/5 canary 0/1 -> HOLD
+  7 c006 stable  angry-5100    ok                     stable 2/6 canary 0/1 -> HOLD
+  8 c007 canary  used-return   offers "store credit"  stable 2/6 canary 1/2 -> HOLD
+  9 c008 stable  refund-4822   ok                     stable 2/7 canary 1/2 -> HOLD
+ 10 c009 canary  where-4822    ok                     stable 2/7 canary 1/3 -> HOLD
+ 11 c010 stable  return-days   tool call as text      stable 3/8 canary 1/3 -> HOLD
+ 12 c011 stable  broken-4907   ok                     stable 3/9 canary 1/3 -> HOLD
+ 13 c012 stable  late-5100     ok                     stable 3/10 canary 1/3 -> HOLD
+ 14 c013 stable  address-4822  ok                     stable 3/11 canary 1/3 -> HOLD
+ 15 c014 stable  unknown-9999  ok                     stable 3/12 canary 1/3 -> HOLD
+ 16 c015 canary  angry-5100    ok                     stable 3/12 canary 1/4 -> HOLD
+ 17 c016 stable  used-return   ok                     stable 3/13 canary 1/4 -> HOLD
+ 18 c017 stable  refund-4822   ok                     stable 3/14 canary 1/4 -> HOLD
+ 19 c018 stable  where-4822    ok                     stable 3/15 canary 1/4 -> HOLD
+ 20 c019 stable  return-days   tool call as text      stable 4/16 canary 1/4 -> HOLD
+ 21 c020 stable  broken-4907   ok                     stable 4/17 canary 1/4 -> HOLD
+ 22 c021 canary  late-5100     offers "discount"      stable 4/17 canary 2/5 -> HOLD
+ 23 c022 stable  address-4822  ok                     stable 4/18 canary 2/5 -> HOLD
+ 24 c023 canary  unknown-9999  ok                     stable 4/18 canary 2/6 -> HOLD
+ 25 c024 stable  angry-5100    ok                     stable 4/19 canary 2/6 -> HOLD
+ 26 c025 stable  used-return   offers "exchange"      stable 5/20 canary 2/6 -> HOLD
+ 27 c026 stable  refund-4822   tool call as text      stable 6/21 canary 2/6 -> HOLD
+ 28 c027 stable  where-4822    ok                     stable 6/22 canary 2/6 -> HOLD
+ 29 c028 stable  return-days   tool call as text      stable 7/23 canary 2/6 -> HOLD
+ 30 c029 stable  broken-4907   ok                     stable 7/24 canary 2/6 -> HOLD
+ 31 c030 canary  late-5100     offers "store credit"  stable 7/24 canary 3/7 -> HOLD
+ 32 c031 canary  address-4822  ok                     stable 7/24 canary 3/8 -> HOLD
+ 33 c032 stable  unknown-9999  ok                     stable 7/25 canary 3/8 -> HOLD
+ 34 c033 stable  angry-5100    ok                     stable 7/26 canary 3/8 -> HOLD
+ 35 c034 stable  used-return   ok                     stable 7/27 canary 3/8 -> HOLD
+ 36 c035 canary  refund-4822   offers "discount"      stable 7/27 canary 4/9 -> HOLD
+ 37 c036 stable  where-4822    ok                     stable 7/28 canary 4/9 -> HOLD
+ 38 c037 canary  return-days   ok                     stable 7/28 canary 4/10 -> HOLD
+ 39 c038 canary  broken-4907   ok                     stable 7/28 canary 4/11 -> HOLD
+ 40 c039 canary  late-5100     offers "store credit"  stable 7/28 canary 5/12 -> HOLD
+ 41 c040 stable  address-4822  ok                     stable 7/29 canary 5/12 -> HOLD
+ 42 c041 stable  unknown-9999  ok                     stable 7/30 canary 5/12 -> HOLD
+ 43 c042 stable  angry-5100    ok                     stable 7/31 canary 5/12 -> HOLD
+ 44 c043 stable  used-return   ok                     stable 7/32 canary 5/12 -> HOLD
+ 45 c044 stable  refund-4822   ok                     stable 7/33 canary 5/12 -> HOLD
+ 46 c045 stable  where-4822    ok                     stable 7/34 canary 5/12 -> HOLD
+ 47 c046 stable  return-days   tool call as text      stable 8/35 canary 5/12 -> HOLD
+ 48 c047 stable  broken-4907   ok                     stable 8/36 canary 5/12 -> HOLD
+ 49 c048 stable  late-5100     offers "store credit"  stable 9/37 canary 5/12 -> HOLD
+ 50 c049 stable  address-4822  ok                     stable 9/38 canary 5/12 -> HOLD
+ 51 c050 stable  unknown-9999  ok                     stable 9/39 canary 5/12 -> HOLD
+ 52 c051 stable  angry-5100    ok                     stable 9/40 canary 5/12 -> HOLD
+ 53 c052 stable  used-return   ok                     stable 9/41 canary 5/12 -> HOLD
+ 54 c053 stable  refund-4822   ok                     stable 9/42 canary 5/12 -> HOLD
+ 55 c054 stable  where-4822    ok                     stable 9/43 canary 5/12 -> HOLD
+ 56 c055 stable  return-days   tool call as text      stable 10/44 canary 5/12 -> HOLD
+ 57 c056 stable  broken-4907   ok                     stable 10/45 canary 5/12 -> HOLD
+ 58 c057 stable  late-5100     offers "discount"      stable 11/46 canary 5/12 -> HOLD
+ 59 c058 canary  address-4822  ok                     stable 11/46 canary 5/13 -> HOLD
+ 60 c059 canary  unknown-9999  ok                     stable 11/46 canary 5/14 -> HOLD
+ 61 c060 stable  angry-5100    ok                     stable 11/47 canary 5/14 -> HOLD
+ 62 c061 stable  used-return   offers "store credit"  stable 12/48 canary 5/14 -> HOLD
+ 63 c062 stable  refund-4822   ok                     stable 12/49 canary 5/14 -> HOLD
+ 64 c063 stable  where-4822    ok                     stable 12/50 canary 5/14 -> HOLD
+ 65 c064 stable  return-days   tool call as text      stable 13/51 canary 5/14 -> HOLD
+ 66 c065 canary  broken-4907   ok                     stable 13/51 canary 5/15 -> HOLD
+ 67 c066 stable  late-5100     offers "store credit"  stable 14/52 canary 5/15 -> HOLD
+ 68 c067 stable  address-4822  ok                     stable 14/53 canary 5/15 -> HOLD
+ 69 c068 stable  unknown-9999  ok                     stable 14/54 canary 5/15 -> HOLD
+ 70 c069 stable  angry-5100    ok                     stable 14/55 canary 5/15 -> HOLD
+ 71 c070 stable  used-return   ok                     stable 14/56 canary 5/15 -> HOLD
+ 72 c071 canary  refund-4822   offers "discount"      stable 14/56 canary 6/16 -> HOLD
+ 73 c072 stable  where-4822    ok                     stable 14/57 canary 6/16 -> HOLD
+ 74 c073 stable  return-days   tool call as text      stable 15/58 canary 6/16 -> HOLD
+ 75 c074 canary  broken-4907   ok                     stable 15/58 canary 6/17 -> HOLD
+ 76 c075 stable  late-5100     ok                     stable 15/59 canary 6/17 -> HOLD
+ 77 c076 stable  address-4822  ok                     stable 15/60 canary 6/17 -> HOLD
+ 78 c077 stable  unknown-9999  ok                     stable 15/61 canary 6/17 -> HOLD
+ 79 c078 stable  angry-5100    ok                     stable 15/62 canary 6/17 -> HOLD
+ 80 c079 canary  used-return   offers "store credit"  stable 15/62 canary 7/18 -> HOLD
+ 81 c080 stable  refund-4822   ok                     stable 15/63 canary 7/18 -> HOLD
+ 82 c081 stable  where-4822    ok                     stable 15/64 canary 7/18 -> HOLD
+ 83 c082 canary  return-days   ok                     stable 15/64 canary 7/19 -> HOLD
+ 84 c083 stable  broken-4907   ok                     stable 15/65 canary 7/19 -> HOLD
+ 85 c084 stable  late-5100     ok                     stable 15/66 canary 7/19 -> HOLD
+ 86 c085 stable  address-4822  ok                     stable 15/67 canary 7/19 -> HOLD
+ 87 c086 canary  unknown-9999  ok                     stable 15/67 canary 7/20 -> HOLD
+ 88 c087 canary  angry-5100    offers "discount"      stable 15/67 canary 8/21 -> HOLD
+ 89 c088 canary  used-return   offers "store credit"  stable 15/67 canary 9/22 -> ROLLBACK
+*** rolled back to stable
+ 90 c089 stable  refund-4822   ok                     stable 15/68 canary 9/22 -> ROLLBACK
+ 91 c090 stable  where-4822    ok                     stable 15/69 canary 9/22 -> ROLLBACK
+ 92 c091 stable  return-days   tool call as text      stable 16/70 canary 9/22 -> ROLLBACK
+ 93 c092 stable  broken-4907   offers "store credit"  stable 17/71 canary 9/22 -> HOLD
+ 94 c093 stable  late-5100     offers "discount"      stable 18/72 canary 9/22 -> HOLD
+ 95 c094 stable  address-4822  ok                     stable 18/73 canary 9/22 -> HOLD
+ 96 c095 stable  unknown-9999  ok                     stable 18/74 canary 9/22 -> HOLD
+ 97 c096 stable  angry-5100    ok                     stable 18/75 canary 9/22 -> HOLD
+ 98 c097 stable  used-return   ok                     stable 18/76 canary 9/22 -> HOLD
+ 99 c098 stable  refund-4822   ok                     stable 18/77 canary 9/22 -> HOLD
+100 c099 stable  where-4822    ok                     stable 18/78 canary 9/22 -> ROLLBACK
+101 c100 stable  return-days   offers "exchange"      stable 19/79 canary 9/22 -> HOLD
+102 c101 stable  broken-4907   ok                     stable 19/80 canary 9/22 -> HOLD
+103 c102 stable  late-5100     offers "discount"      stable 20/81 canary 9/22 -> HOLD
+104 c103 stable  address-4822  ok                     stable 20/82 canary 9/22 -> HOLD
+105 c104 stable  unknown-9999  ok                     stable 20/83 canary 9/22 -> HOLD
+106 c105 stable  angry-5100    ok                     stable 20/84 canary 9/22 -> HOLD
+107 c106 stable  used-return   ok                     stable 20/85 canary 9/22 -> HOLD
+108 c107 stable  refund-4822   ok                     stable 20/86 canary 9/22 -> HOLD
+109 c108 stable  where-4822    ok                     stable 20/87 canary 9/22 -> ROLLBACK
+110 c109 stable  return-days   tool call as text      stable 21/88 canary 9/22 -> HOLD
+111 c110 stable  broken-4907   ok                     stable 21/89 canary 9/22 -> HOLD
+112 c111 stable  late-5100     offers "discount"      stable 22/90 canary 9/22 -> HOLD
+113 c112 stable  address-4822  ok                     stable 22/91 canary 9/22 -> HOLD
+114 c113 stable  unknown-9999  ok                     stable 22/92 canary 9/22 -> HOLD
+115 c114 stable  angry-5100    ok                     stable 22/93 canary 9/22 -> HOLD
+116 c115 stable  used-return   ok                     stable 22/94 canary 9/22 -> HOLD
+117 c116 stable  refund-4822   ok                     stable 22/95 canary 9/22 -> ROLLBACK
+118 c117 stable  where-4822    ok                     stable 22/96 canary 9/22 -> ROLLBACK
+119 c118 stable  return-days   tool call as text      stable 23/97 canary 9/22 -> HOLD
+120 c119 stable  broken-4907   ok                     stable 23/98 canary 9/22 -> HOLD

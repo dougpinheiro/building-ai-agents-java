@@ -1,0 +1,26 @@
+$ mvn -q package
+$ java -jar target/refresher-1.0.0.jar
+Shop: Acme Logistics
+5100 late? true
+Order 5100
+delivered
+
+$ ACME_SHOP_NAME="Acme Lisboa" java -jar target/refresher-1.0.0.jar
+Shop: Acme Lisboa
+...
+
+$ java -jar target/refresher-1.0.0.jar --acme.shop.late-after-days=0
+APPLICATION FAILED TO START
+Binding to target acme.ShopProperties failed:
+
+    Property: acme.shop.lateAfterDays
+    Value: "0"
+    Origin: "acme.shop.late-after-days" from property source "commandLineArgs"
+    Reason: must be greater than 0
+
+$ ACME_SHOP_LATE_AFTER_DAYS=0 java -jar target/refresher-1.0.0.jar
+    Origin: System Environment Property "ACME_SHOP_LATE_AFTER_DAYS"
+    Reason: must be greater than 0
+$ ACME_SHOP_LATEAFTERDAYS=0 java -jar target/refresher-1.0.0.jar
+    Origin: System Environment Property "ACME_SHOP_LATEAFTERDAYS"
+    Reason: must be greater than 0

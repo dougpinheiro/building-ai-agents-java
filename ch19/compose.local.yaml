@@ -1,0 +1,5 @@
+# For the book's measurements only: reuse models already pulled
+services:
+  ollama:
+    volumes:
+      - ${HOME}/.ollama:/root/.ollama

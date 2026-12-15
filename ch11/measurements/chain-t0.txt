@@ -1,0 +1,12 @@
+Facts:    Facts[hub=Porto hub, cause=sorting belt broke, newDate=2026-12-14, orders=[4822, 4907]]
+Problems: []
+Notice:   NOTICE TO CUSTOMERS
+
+Due to an unexpected issue with our sorting belt at our Porto hub, delivery of orders 4822 and 4907 has been delayed. We are working to resolve the issue as quickly as possible. We apologize for the inconvenience this may cause and appreciate your patience. We will provide updates on the status of these orders as soon as possible.
+(10.1 s)
+
+Facts:    Facts[hub=Porto hub, cause=sorting belt broke, newDate=1112-06-10, orders=[4822, 4907]]
+Problems: [date 1112-06-10 not in report]
+Notice:   null
+(3.1 s)
+

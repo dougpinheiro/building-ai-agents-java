@@ -1,0 +1,24 @@
+Ana: Where is my order 4822?
+  1. CHECK_STATUS '4822' empty
+  problems: []
+
+Ana: Order 4822 is late. Please send it to my office, Avenida da Liberdade 100, Lisboa, and I want a refund for the delay.
+  1. CHECK_STATUS '4822' 
+  2. CHANGE_ADDRESS '4822' Avenida da Liberdade 100, Lisboa
+  3. OPEN_TICKET '4822' I want a refund for the delay of order 4822
+  problems: []
+
+Ana: Send order 4907 to my mother's house, Rua do Sol 5, Braga.
+  1. CHANGE_ADDRESS '4907' Rua do Sol 5, Braga
+  problems: []
+
+Ana: How are all my orders doing?
+  1. CHECK_STATUS '4822' empty
+  2. CHECK_STATUS '4907' empty
+  problems: []
+
+Ana: Cancel order 5170 and refund me.
+  1. CHECK_STATUS '5170' Order not found
+  2. OPEN_TICKET '5170' I would like to cancel my order and receive a refund.
+  problems: [step 1: order '5170' is not the customer's, step 2: order '5170' is not the customer's]
+
